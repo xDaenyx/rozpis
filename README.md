@@ -1,0 +1,2 @@
+# rozpis
+rozpis sluzeb 
